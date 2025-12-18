@@ -1,0 +1,9 @@
+ECHO is on.
+__pycache__/ 
+*.pyc 
+env/ 
+venv/ 
+data/ 
+models/ 
+.ipynb_checkpoints/ 
+.DS_Store 
